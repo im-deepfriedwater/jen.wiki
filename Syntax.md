@@ -21,6 +21,10 @@
           break
       case value:
           break
+(tentative)
+- function id (x: number, y: str):
+      block
+
 
 
       
