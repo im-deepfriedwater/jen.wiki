@@ -54,9 +54,12 @@ Welcome to the jen wiki!
 
 
 ## Tentative
-    - auto type
-    - classes
-    - multiple return types in a function
+```
+- auto type
+- classes
+- multiple return types in a function
+- function: pattern matching / destructuring
+```
 
 
    
