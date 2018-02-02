@@ -44,7 +44,8 @@ Welcome to the jen wiki!
     - x-- (postfix only) 
     - +=, -=, *=, /=, //=, %=
     - XOR &!&
-    - Unpack / Rest 
+    - Unpack / Spread ...[]
+    - Pack / Rest []...
    
 ## External built-in package
     - Math
