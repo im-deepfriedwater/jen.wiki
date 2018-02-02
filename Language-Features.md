@@ -1,7 +1,9 @@
+# Language Features
+
 Welcome to the jen wiki!
 
-Jen is:
-
+## jen is:
+```
 - a scripting language
 - with strong and static typing
 - with inferred typing
@@ -21,15 +23,7 @@ Jen is:
     - number
     - array_list
         - heterogeneous type 
-
-## Tentative
-    - auto type
-    - classes
-    - multiple return types in a function
-
-## External Built-in Packages
-    - Math methods
-    - 
+```
 ## Operators
     - Add +
     - Substract -
@@ -46,24 +40,25 @@ Jen is:
     - And &&
     - Or ||
     - Not !
-    - x ++ (postfix only) 
-    - x -- (postfix only) 
-    - +=, *=, /=, //=, %=
+    - x++ (postfix only) 
+    - x-- (postfix only) 
+    - +=, -=, *=, /=, //=, %=
     - XOR &!&
-    - Absolute value | x | 
-    - Power x ^ a
+    - Unpack / Rest 
    
 ## External built-in package
     - Math
+    - Absolute value | x | 
+    - Power x ^ a
+
+
+## Tentative
+    - auto type
+    - classes
+    - multiple return types in a function
+
 
    
-
-
-
-
-``
-
-
 
 
 
