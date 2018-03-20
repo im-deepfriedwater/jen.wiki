@@ -22,9 +22,9 @@
 - While 
 
 ### Jen
-- Exp0_and
-- Exp0_or
-- Exp0_xor
+- Exp0_and ✅
+- Exp0_or ✅
+- Exp0_xor ✅
 - Exp5_unary
 - varId ✅         
 - constId ✅
