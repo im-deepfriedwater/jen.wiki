@@ -26,6 +26,8 @@
 - Exp0_or ✅
 - Exp0_xor ✅
 - Exp5_unary
+  - not ! ✅
+  - negative - ;; waiting for grammar to be implemented
 - varId ✅         
 - constId ✅
 - packageId ✅
