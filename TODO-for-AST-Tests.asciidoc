@@ -9,9 +9,9 @@
 
 ### Justin
 - Exp6_accessor ✅
-- Exp7_parens
 - Declaration ✅
 - Assignment ✅
+- grammar fix
 
 ### Elizabeth
 - List
@@ -27,6 +27,7 @@
 - Exp5_unary
   * not ! ✅
   * negative - ;; waiting for grammar to be implemented
+- Exp7_parens ✅
 - varId ✅         
 - constId ✅
 - packageId ✅
@@ -38,5 +39,13 @@
 - stringLiteral ✅
 - returnExp ✅
 - SumType ✅
+
+### Tyler
+- ✈️🗾 
+
+
+
+
+
 
 
