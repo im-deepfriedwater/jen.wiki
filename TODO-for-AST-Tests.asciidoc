@@ -19,7 +19,6 @@
 ### Elizabeth
 - List
 - ListType          
-- SumType
 - FuncCall
 - For
 - While 
@@ -27,6 +26,7 @@
 ### Jen
 - Exp0_and
 - Exp0_or
+- Exp0_xor
 - varId              
 - constId
 - packageId
@@ -37,5 +37,6 @@
 - errLiteral
 - stringLiteral
 - returnExp
-- Exp0_xor
+- SumType
+
 
