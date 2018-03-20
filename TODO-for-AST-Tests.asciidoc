@@ -9,7 +9,6 @@
 
 ### Justin
 - Exp6_accessor ✅
-- Exp6_binary
 - Exp7_parens
 - Declaration ✅
 - Assignment ✅
