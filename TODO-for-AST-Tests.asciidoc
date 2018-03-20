@@ -28,9 +28,9 @@
 - Exp0_or
 - Exp0_xor
 - Exp5_unary
-- varId              
-- constId
-- packageId
+- varId ✅         
+- constId ✅
+- packageId ✅
 
 ### Anthony
 - SubscriptExp ✅
