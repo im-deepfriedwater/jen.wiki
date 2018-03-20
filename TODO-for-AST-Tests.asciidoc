@@ -35,7 +35,7 @@
 ### Anthony
 - SubscriptExp ✅
 - numLiteral ✅
-- errLiteral
+- errLiteral ✅
 - stringLiteral ✅
 - returnExp ✅
 - SumType ✅
