@@ -8,13 +8,11 @@
 - Exp4_binary
 
 ### Justin
-
-
-- Exp6_accessor     
+- Exp6_accessor 
 - Exp6_binary
 - Exp7_parens
-- Declaration
-- Assignment
+- Declaration ✅
+- Assignment  
 
 ### Elizabeth
 - List
