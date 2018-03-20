@@ -1,0 +1,34 @@
+## This page details the assignments for the AST tests. 
+### Thomas
+- Exp0_and
+- Exp0_or
+- Exp0_xor
+- Exp1_binary   
+- Exp2_binary
+
+### Justin
+- Exp3_binary
+- Exp4_binary
+- Exp5_not
+- Exp6_accessor     
+- Exp6_binary
+
+### Elizabeth
+- Exp7_parens
+- List
+- ListType          
+- SumType
+- FuncCall
+
+### Jen
+
+- SubscriptExp
+- varId              
+- constId
+- packageId
+
+### Anthony
+- booleanLiteral
+- numLiteral
+- errLiteral
+- stringLiteral
