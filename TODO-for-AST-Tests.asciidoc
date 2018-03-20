@@ -1,11 +1,11 @@
 ## This page details the assignments for the AST tests. 
 ### Thomas
 - Conditional
-- TypeDec
-- Exp1_binary   
-- Exp2_binary
-- Exp3_binary
-- Exp4_binary
+- TypeDec ✅
+- Exp1_binary ✅
+- Exp2_binary ✅
+- Exp3_binary ✅
+- Exp4_binary ✅
 
 ### Justin
 - Exp6_accessor ✅
