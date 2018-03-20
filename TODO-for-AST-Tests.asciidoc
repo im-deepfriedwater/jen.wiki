@@ -34,10 +34,10 @@
 
 ### Anthony
 - SubscriptExp ✅
-- numLiteral
+- numLiteral ✅
 - errLiteral
-- stringLiteral
-- returnExp
-- SumType
+- stringLiteral ✅
+- returnExp ✅
+- SumType ✅
 
 
