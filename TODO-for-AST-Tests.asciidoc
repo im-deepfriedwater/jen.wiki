@@ -9,7 +9,7 @@
 
 ### Justin
 
-- Exp5_not
+
 - Exp6_accessor     
 - Exp6_binary
 - Exp7_parens
@@ -27,6 +27,7 @@
 - Exp0_and
 - Exp0_or
 - Exp0_xor
+- Exp5_unary
 - varId              
 - constId
 - packageId
