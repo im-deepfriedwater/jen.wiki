@@ -14,11 +14,11 @@
 - grammar fix
 
 ### Elizabeth
-- List
+- List ✅
 - ListType          
 - FuncCall
 - For
-- While 
+- While ✅
 
 ### Jen
 - Exp0_and ✅
