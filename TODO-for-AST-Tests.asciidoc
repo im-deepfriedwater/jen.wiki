@@ -33,7 +33,7 @@
 - packageId
 
 ### Anthony
-- SubscriptExp
+- SubscriptExp ✅
 - numLiteral
 - errLiteral
 - stringLiteral
