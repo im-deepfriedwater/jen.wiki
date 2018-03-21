@@ -1,6 +1,6 @@
 ## This page details the assignments for the AST tests. 
 ### Thomas
-- Conditional
+- Conditional ✅
 - TypeDec ✅
 - Exp1_binary ✅
 - Exp2_binary ✅
