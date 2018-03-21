@@ -16,8 +16,8 @@
 ### Elizabeth
 - List ✅
 - ListType ✅          
-- FuncCall
-- For
+- FuncCall ✅
+- For ✅
 - While ✅
 
 ### Jen
