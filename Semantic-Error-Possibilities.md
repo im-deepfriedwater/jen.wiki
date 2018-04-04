@@ -1,0 +1,5 @@
+- type checking
+- correct number of args
+- type inference
+- symbol tables
+- scope resolution
