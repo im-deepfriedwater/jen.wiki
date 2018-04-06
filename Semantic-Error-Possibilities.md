@@ -3,3 +3,5 @@
 - type inference
 - symbol tables
 - scope resolution
+- check for unused declared variables
+- check for variables that have been used before declared
