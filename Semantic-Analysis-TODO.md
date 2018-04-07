@@ -1,10 +1,13 @@
+### Justin
 - type checking <- error
-- correct number of args <- error
 - type inference <- analysis
+### Jen
+- correct number of args <- error
+### Tyler
 - check for unused declared variables <- warning
-- check for variables that have been used before declared <- error
+### Thomas
 - check for return outside of a function <- error
+### Elizabeth
 - check for break outside of a loop <- error
-
-- symbol tables
+### For later
 - scope resolution 
