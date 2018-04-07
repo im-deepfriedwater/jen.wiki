@@ -4,7 +4,7 @@
 - check for unused declared variables <- warning
 - check for variables that have been used before declared <- error
 - check for return outside of a function <- error
-- check for break outside of a function <- error
+- check for break outside of a loop <- error
 
 - symbol tables
 - scope resolution 
