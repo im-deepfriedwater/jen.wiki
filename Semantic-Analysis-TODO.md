@@ -1,8 +1,9 @@
 ### Justin
 - type checking <- error
-- type inference <- analysis
+- fix ast for func dec
 ### Jen
 - correct number of args <- error
+- type inference <- analysis
 ### Tyler
 - check for unused declared variables <- warning
 ### Thomas
