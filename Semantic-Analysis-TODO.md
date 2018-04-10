@@ -12,3 +12,4 @@
 - check for break outside of a loop <- error
 ### For later
 - scope resolution 
+- function type checking
