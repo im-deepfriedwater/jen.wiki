@@ -1,9 +1,11 @@
 ### Justin
 - type checking <- error
-- fix ast for func dec
-### Jen
-- correct number of args <- error
 - type inference <- analysis
+- function: fix func dec, object, signature, annotation
+### Jen
+- function: correct number of args <- error
+- function: return must have a correct return type <- error
+- function: fix func dec, object, signature, annotation
 ### Tyler
 - check for unused declared variables <- warning
 ### Thomas
@@ -11,6 +13,10 @@
 - records
 ### Elizabeth
 - check for break outside of a loop <- error ✅
+- fixing the test
+### Anthony
+- website (including adding errors)
+
 ### For later
 - scope resolution 
 - function type checking
