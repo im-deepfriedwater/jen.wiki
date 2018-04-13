@@ -21,3 +21,4 @@
 - function type checking
 - ensure constant variables are not reassigned to
 - binary_expression type checking
+- custom types (aka sum types)
