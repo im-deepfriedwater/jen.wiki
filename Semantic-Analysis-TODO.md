@@ -13,7 +13,6 @@
 - records
 ### Elizabeth
 - check for break outside of a loop <- error ✅
-- fixing the test
 ### Anthony
 - website (including adding errors)
 
