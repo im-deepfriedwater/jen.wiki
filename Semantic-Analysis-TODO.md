@@ -19,3 +19,4 @@
 ### For later
 - scope resolution 
 - function type checking
+- ensure constant variables are not reassigned to
