@@ -1,11 +1,11 @@
 ### Justin
 - type checking <- error
 - type inference <- analysis
-- function: fix func dec, object, signature, annotation
+- function: fix func dec, object, signature, annotation ✅
 ### Jen
-- function: correct number of args <- error
+- function: correct number of args <- error ✅
 - function: return must have a correct return type <- error
-- function: fix func dec, object, signature, annotation
+- function: fix func dec, object, signature, annotation ✅
 ### Tyler
 - check for unused declared variables <- warning
 ### Thomas
@@ -18,7 +18,7 @@
 
 ### For later
 - scope resolution 
-- function type checking
+- function type checking (when calling the function)
 - ensure constant variables are not reassigned to
 - binary_expression type checking
 - custom types (aka sum types)
