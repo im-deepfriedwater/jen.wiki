@@ -3,6 +3,7 @@
 - type inference <- analysis
 - function: fix func dec, object, signature, annotation ✅
 ### Jen
+- function: type checking arguments for function call ✅ 
 - function: correct number of args <- error ✅
 - function: return must have a correct return type <- error
 - function: fix func dec, object, signature, annotation ✅
@@ -18,7 +19,6 @@
 
 ### For later
 - scope resolution 
-- function type checking (when calling the function)
 - ensure constant variables are not reassigned to
 - binary_expression type checking
 - custom types (aka sum types)
