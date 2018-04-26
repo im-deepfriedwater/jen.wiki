@@ -11,7 +11,8 @@
 - check for unused declared variables <- warning
 ### Thomas
 - check for return outside of a function <- error ✅
-- records
+- records: detect duplicate field names <- error ✅
+- records: proper fields/types for a record in a function's parameters
 ### Elizabeth
 - check for break outside of a loop <- error ✅
 ### Anthony
