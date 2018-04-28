@@ -1,4 +1,4 @@
-## Sum Types with List Expressions
+### Sum Types with List Expressions
 
 Normally in jen, declaring a variable of:
 ``` x := [1, 2, 3] ```
