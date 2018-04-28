@@ -3,7 +3,10 @@
 - type inference for binary ops <- analysis
 - type inference for lists
 - type inference for unary ops
+- sum types implementation
 - function: fix func dec, object, signature, annotation ✅
+- scope resolution ✅
+
 ### Jen
 - function: type checking arguments for function call ✅ 
 - function: correct number of args <- error ✅
@@ -21,7 +24,4 @@
 - website (including adding errors)
 
 ### For later
-- scope resolution 
 - ensure constant variables are not reassigned to
-- binary_expression type checking
-- custom types (aka sum types)
