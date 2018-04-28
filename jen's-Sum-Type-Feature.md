@@ -1,5 +1,3 @@
-## Sum types are primarily used in jen for allowing functions to take on different types for a given variable.
-
 ## Sum Types with List Expressions
 
 Normally in jen, declaring a variable of:
