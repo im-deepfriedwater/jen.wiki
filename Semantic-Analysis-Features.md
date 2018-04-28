@@ -1,6 +1,8 @@
 ### Justin
 - type checking <- error
-- type inference <- analysis
+- type inference for binary ops <- analysis
+- type inference for lists
+- type inference for unary ops
 - function: fix func dec, object, signature, annotation ✅
 ### Jen
 - function: type checking arguments for function call ✅ 
