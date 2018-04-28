@@ -25,3 +25,4 @@
 
 ### For later
 - ensure constant variables are not reassigned to
+- make type checking tests for binary ops 
