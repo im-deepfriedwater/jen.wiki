@@ -15,7 +15,7 @@ For example, assume the following code snippet in jen:
  x := [1, 2, 'three'] ; does not error out!
 ```
 
-Technically, x is still a homogeneous list! It is a list of numstring. What happens behind the scene is:
+Technically, x is still a homogeneous list! It is a list of numstrings. What happens behind the scene is:
 1. At compile time, when type inference is performed on the list expression, the compiler iterates through each expression in the list.
 2. It builds an approximate type, taking note of each expression in the list. If there is only a single basic type in the list, then that is pretty trivial to decide a type.
 3. However, if it begins to see different types in the array, it remembers all the different types it sees.
