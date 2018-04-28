@@ -3,7 +3,7 @@
 Normally in jen, declaring a variable of:
 ``` x := [1, 2, 3] ```
 
-Calls on jen's type inference for lists to evaluate it as a ```list number``` type.
+... calls on jen's type inference for lists to evaluate it as a ```list number``` type.
 
 But what about defining list expressions of differing types? 
 
