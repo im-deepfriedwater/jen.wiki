@@ -1,3 +1,4 @@
+# Below is a list of Semantic Analysis Features currently being worked on by the jen-lang team! 
 ### Justin
 - type checking <- error
 - type inference for binary ops <- analysis
