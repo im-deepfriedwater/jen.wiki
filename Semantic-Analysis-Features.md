@@ -13,16 +13,12 @@
 - function: return must have a correct return type <- error
 - function: fix func dec, object, signature, annotation ✅
 ### Tyler
-- check for unused declared variables <- warning
+- check for unused declared variables <- warning ✅
+- ensure constant variables are not reassigned to
+- make type checking tests for binary ops ✅
 ### Thomas
 - check for return outside of a function <- error ✅
 - records: detect duplicate field names <- error ✅
 - records: proper fields/types for a record in a function's parameters
 ### Elizabeth
 - check for break outside of a loop <- error ✅
-### Anthony
-- website (including adding errors)
-
-### For later
-- ensure constant variables are not reassigned to
-- make type checking tests for binary ops 
