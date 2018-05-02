@@ -4,7 +4,7 @@
 - type inference for binary ops ✅
 - type inference for lists
 - type inference for unary ops ✅
-- sum types implementation
+- sum types implementation ✅
 - function: fix func dec, object, signature, annotation ✅
 - scope resolution ✅
 
