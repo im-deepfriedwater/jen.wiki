@@ -16,7 +16,7 @@
 ### Tyler
 - check for unused declared variables <- warning ✅
 - ensure constant variables are not reassigned to
-- make type checking tests for binary ops ✅
+- make type checking tests for binary ops 
 ### Thomas
 - check for return outside of a function <- error ✅
 - records: detect duplicate field names <- error ✅
