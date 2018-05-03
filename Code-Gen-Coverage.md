@@ -14,7 +14,7 @@
 - [ ] Subscript Expression - jen
 - [x] Binary Expressions
 - [x] Unary Expressions
-- [ ] Sum Type <- should be ignored - elizabeth
+- [x] Sum Type <- should be ignored - elizabeth
 - [ ] pi should be implemented as a builtin library function
 - [x] function call emit/return properly
 - [ ] Undefined being printed 
