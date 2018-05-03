@@ -9,14 +9,14 @@
 - [x] Return Statement
 - [x] Assignment
 - [x] Function Declaration
-- [ ] For Loop - justin
+- [ ] For Loop - jen
 - [x] error - elizabeth
-- [ ] Subscript Expression - justin 
+- [ ] Subscript Expression - jen
 - [x] Binary Expressions
 - [x] Unary Expressions
 - [ ] Sum Type <- should be ignored - elizabeth
 - [ ] pi should be implemented as a builtin library function
-- [ ] function call emit/return properly
+- [x] function call emit/return properly
 - [ ] Undefined being printed 
 - [ ] XOR
 ### Ignored
