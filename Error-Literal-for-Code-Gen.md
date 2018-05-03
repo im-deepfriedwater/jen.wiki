@@ -8,7 +8,7 @@ if x == err:
 ```
 
 
-- At the top level of a jen program define variables
+- At the top level of a jen program define variables that are stand ins for the error literal values.
 
 ```
 ok = 'ok'
