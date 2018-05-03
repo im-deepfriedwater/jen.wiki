@@ -8,11 +8,12 @@
 - Identifier Expressions
 - Return Statement
 - Assignment
+- Function Declaration
+
 
 ### TODO
 - For Loop
 - Literals: error, boolean
-- Function Declaration
 - Subscript Expression
 - Binary Expressions
 - Unary Expressions
