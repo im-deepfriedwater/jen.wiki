@@ -1,5 +1,5 @@
 ```
-
+; jen-lang
 x := err
 
 if x == err:
@@ -11,6 +11,7 @@ if x == err:
 - At the top level of a jen program define variables that are stand ins for the error literal values.
 
 ```
+# python target code
 ok = 'ok'
 err = 'err'
 
