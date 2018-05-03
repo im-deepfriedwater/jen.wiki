@@ -17,6 +17,7 @@
 - [ ] Sum Type <- should be ignored - elizabeth
 - [ ] pi should be implemented as a builtin library function
 - [ ] function call emit/return properly
+- [ ] Undefined being printed 
 
 ### Ignored
 - [x] Comments
