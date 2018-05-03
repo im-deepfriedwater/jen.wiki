@@ -10,7 +10,7 @@
 - [x] Assignment
 - [x] Function Declaration
 - [ ] For Loop - justin
-- [ ] error - elizabeth
+- [x] error - elizabeth
 - [ ] Subscript Expression - justin 
 - [x] Binary Expressions
 - [x] Unary Expressions
