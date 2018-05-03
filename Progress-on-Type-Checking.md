@@ -1,6 +1,6 @@
-- [ ] Function Call
-- [ ] Variable Assignment
-- [ ] Variable Declaration
-- [ ] Mathematical Operations
-- [ ] Logical Ops have to reduce boolean values
-- [ ] Comparators need to have numerical operands
+- [x] Function Call
+- [x] Variable Assignment
+- [x] Variable Declaration
+- [x] Mathematical Operations
+- [x] Logical Ops have to reduce boolean values
+- [x] Comparators need to have numerical operands
