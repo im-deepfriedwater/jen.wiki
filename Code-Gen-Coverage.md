@@ -12,12 +12,12 @@
 
 
 ### TODO
-- For Loop
-- Literals: error, boolean
-- Subscript Expression
-- Binary Expressions
-- Unary Expressions
-- Sum Type <- should be ignored
+- For Loop - justin
+- Literals: error, boolean - elizabeth
+- Subscript Expression - justin 
+- Binary Expressions - jen
+- Unary Expressions - jen
+- Sum Type <- should be ignored -- elizabeth
 
 ### Ignored
 - Comments
