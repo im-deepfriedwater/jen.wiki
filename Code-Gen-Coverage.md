@@ -1,7 +1,7 @@
 - [x] Variable Declaration
 - [x] Conditional if/elseif/else
 - [x] While
-- [x] Literals: number, string,
+- [x] Literals: number, string, boolean
 - [x] Function Call
 - [x] Function Object 
 - [x] Break
@@ -10,14 +10,14 @@
 - [x] Assignment
 - [x] Function Declaration
 - [ ] For Loop - justin
-- [ ] Literals: error, boolean - elizabeth
+- [ ] error - elizabeth
 - [ ] Subscript Expression - justin 
-- [ ] Binary Expressions - jen
-- [ ] Unary Expressions - jen
+- [x] Binary Expressions
+- [x] Unary Expressions
 - [ ] Sum Type <- should be ignored - elizabeth
 - [ ] pi should be implemented as a builtin library function
 - [ ] function call emit/return properly
 - [ ] Undefined being printed 
-
+- [ ] XOR
 ### Ignored
 - [x] Comments
