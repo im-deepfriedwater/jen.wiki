@@ -7,6 +7,7 @@
 - Break
 - Identifier Expressions
 - Return Statement
+- Assignment
 
 ### TODO
 - For Loop
@@ -15,7 +16,6 @@
 - Subscript Expression
 - Binary Expressions
 - Unary Expressions
-- Assignment
 - Sum Type <- should be ignored
 
 ### Ignored
