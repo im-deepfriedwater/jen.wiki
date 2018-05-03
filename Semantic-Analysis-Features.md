@@ -3,6 +3,7 @@
 - type checking <- error
 - type inference for binary ops ✅
 - type inference for lists
+- type checking in for loop iteratable expression
 - type inference for unary ops ✅
 - sum types implementation ✅
 - function: fix func dec, object, signature, annotation ✅
