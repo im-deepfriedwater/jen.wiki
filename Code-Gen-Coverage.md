@@ -14,10 +14,11 @@
 - [ ] Subscript Expression - jen
 - [x] Binary Expressions
 - [x] Unary Expressions
-- [x] Sum Type
 - [ ] pi should be implemented as a builtin library function
 - [x] function call emit/return properly
 - [ ] Undefined being printed 
 - [x] XOR, divmod, power
+- [ ] a.length -> len(a)
 ### Ignored
 - [x] Comments
+- [x] Sum Type
