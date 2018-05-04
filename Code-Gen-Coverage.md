@@ -14,7 +14,7 @@
 - [ ] Subscript Expression - jen
 - [x] Binary Expressions
 - [x] Unary Expressions
-- [ ] pi should be implemented as a builtin library function
+- [x] builtin library function: toUpper, toLower, pi, random, sqrt
 - [x] function call emit/return properly
 - [ ] Undefined being printed 
 - [x] XOR, divmod, power
