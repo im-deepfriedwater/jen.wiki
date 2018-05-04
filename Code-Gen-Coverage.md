@@ -18,7 +18,7 @@
 - [x] function call emit/return properly
 - [ ] Undefined being printed 
 - [x] XOR, divmod, power
-- [ ] a.length -> len(a)
+- [x] a.length -> len(a)
 ### Ignored
 - [x] Comments
 - [x] Sum Type
