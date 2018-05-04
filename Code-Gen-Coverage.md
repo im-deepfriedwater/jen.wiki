@@ -14,10 +14,10 @@
 - [ ] Subscript Expression - jen
 - [x] Binary Expressions
 - [x] Unary Expressions
-- [x] Sum Type <- should be ignored - elizabeth
+- [x] Sum Type
 - [ ] pi should be implemented as a builtin library function
 - [x] function call emit/return properly
 - [ ] Undefined being printed 
-- [ ] XOR
+- [x] XOR, divmod, power
 ### Ignored
 - [x] Comments
