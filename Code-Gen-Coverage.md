@@ -9,14 +9,13 @@
 - [x] Return Statement
 - [x] Assignment
 - [x] Function Declaration
-- [ ] For Loop - jen
-- [x] error - elizabeth
-- [ ] Subscript Expression - jen
+- [x] For Loop
+- [x] error
+- [x] Subscript Expression
 - [x] Binary Expressions
 - [x] Unary Expressions
 - [x] builtin library function: toUpper, toLower, pi, random, sqrt
 - [x] function call emit/return properly
-- [ ] Undefined being printed 
 - [x] XOR, divmod, power
 - [x] a.length -> len(a)
 ### Ignored
